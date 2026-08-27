@@ -1,0 +1,748 @@
+{
+  "id": "ba-trieu",
+  "name": "Bà Triệu",
+  "nameEn": "Lady Trieu",
+  "aliases": {
+    "vi": [
+      "Triệu Ẩu",
+      "Triệu Muội (một cách chép)",
+      "Triệu Thị Chinh/Trinh (tên gọi xuất hiện trong cách kể muộn)"
+    ],
+    "en": [
+      "Trieu Au",
+      "Trieu Muoi (one recorded form)",
+      "Trieu Thi Chinh/Trinh (a later naming tradition)"
+    ]
+  },
+  "period": "Cửu Chân • năm 248 • thời Đông Ngô cai trị Giao Châu",
+  "periodEn": "Cuu Chan • 248 CE • Eastern Wu rule in Jiaozhou",
+  "years": "Năm sinh không rõ – 248",
+  "yearsEn": "Birth year unknown – 248 CE",
+  "reign": "Không trị vì; lãnh đạo cuộc nổi dậy năm 248",
+  "reignEn": "No reign; led an uprising in 248 CE",
+  "dynasty": "Phong trào chống chính quyền Đông Ngô",
+  "dynastyEn": "Resistance movement against Eastern Wu rule",
+  "capital": "Không có kinh đô được nguồn xác nhận",
+  "capitalEn": "No capital is established by the permitted sources",
+  "metadataEvidence": {
+    "name": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_name_with_variants"
+    },
+    "period": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_context"
+    },
+    "years": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "uncertain_birth_and_recorded_death_year"
+    },
+    "reign": {
+      "sourceIds": [
+        "S1",
+        "S2"
+      ],
+      "evidenceType": "not_a_reign"
+    },
+    "dynasty": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_context"
+    },
+    "capital": {
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "evidence_limit"
+    },
+    "model": {
+      "sourceIds": [],
+      "evidenceType": "user_supplied_asset"
+    },
+    "narration": {
+      "sourceIds": [],
+      "evidenceType": "user_supplied_asset"
+    }
+  },
+  "model": "./assets/ba-trieu.glb",
+  "narration": {
+    "vi": "./assets/ba-trieu-vi.mp3",
+    "en": "./assets/ba-trieu-en.mp3"
+  },
+  "intro": {
+    "vi": "Khám phá Bà Triệu qua mô hình 3D, hồ sơ phân loại chứng cứ, tra cứu sử liệu, giả định lịch sử và nhập vai quyết sách.",
+    "en": "Explore Lady Trieu through a 3D model, an evidence-labelled profile, historical inquiry, counterfactual analysis and decision role-play.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "evidenceType": "editorial_summary"
+  },
+  "dustSecret": {
+    "vi": "Năm 248, tại Cửu Chân, một người phụ nữ được sử Việt đời sau gọi là Triệu Ẩu đã tập hợp lực lượng chống chính quyền Đông Ngô. Nhiều chi tiết quen thuộc về tên thật, tuổi, gia đình và lời nói của bà chỉ xuất hiện trong các cách kể muộn hơn.",
+    "en": "In 248 CE, in Cuu Chan, a woman later Vietnamese chronicles called Trieu Au gathered forces against Eastern Wu rule. Many familiar details about her personal name, age, family and words appear only in later narratives.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ],
+    "evidenceType": "historical_fact_and_evidence_limit"
+  },
+  "qaPlaceholder": {
+    "vi": "Ví dụ: Các nguồn chép gì chắc chắn về Bà Triệu?",
+    "en": "Example: What do the sources securely record about Lady Trieu?"
+  },
+  "whatifPlaceholder": {
+    "vi": "Nếu một điều kiện của cuộc nổi dậy năm 248 thay đổi thì…",
+    "en": "What if one condition of the 248 uprising changed…"
+  },
+  "profileSections": [
+    {
+      "title": "Tên gọi và giới hạn nhận diện",
+      "titleEn": "Names and limits of identification",
+      "body": "Đại Việt sử ký toàn thư gọi người nữ thủ lĩnh ở Cửu Chân là Triệu Ẩu và dẫn Giao Chỉ chí chép một dạng tên khác là Triệu Muội. Việt Nam sử lược dùng tên Triệu Thị Chinh và chú rằng các lần in trước ghi Triệu Ẩu. Vì vậy website dùng tên quen thuộc “Bà Triệu”, đồng thời không coi “Triệu Thị Trinh” là tên thật đã được nguồn sớm xác nhận chắc chắn.",
+      "bodyEn": "The Complete Annals calls the female leader in Cuu Chan Trieu Au and cites the Jiaozhi Gazetteer with another form, Trieu Muoi. Viet Nam Su Luoc uses Trieu Thi Chinh and notes that earlier editions used Trieu Au. The site therefore uses the familiar name “Lady Trieu” without treating “Trieu Thi Trinh” as a securely established early personal name.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_name_and_dispute"
+    },
+    {
+      "title": "Bối cảnh Cửu Chân dưới Đông Ngô",
+      "titleEn": "Cuu Chan under Eastern Wu rule",
+      "body": "Sau khi Sĩ Nhiếp mất, Đông Ngô tổ chức lại bộ máy cai trị ở Giao Châu. Các ghi chép về năm 248 cho thấy Cửu Chân và Giao Chỉ có biến động, thành ấp bị tiến công và chính quyền Ngô phải cử Lục Dận sang xử lý. Nguyên nhân cụ thể của toàn bộ phong trào không thể thu gọn vào một câu chuyện cá nhân duy nhất.",
+      "bodyEn": "After Si Nhiep died, Eastern Wu reorganized administration in Jiaozhou. Accounts of 248 describe unrest in Cuu Chan and Jiaozhi, attacks on towns and the appointment of Lu Yin to restore control. The movement’s causes cannot be reduced to one personal story.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_context_and_interpretation"
+    },
+    {
+      "title": "Cuộc nổi dậy năm 248",
+      "titleEn": "The uprising of 248 CE",
+      "body": "Toàn thư chép dân Cửu Chân đánh hãm thành ấp; sau đó một người con gái ở Cửu Chân là Triệu Ẩu họp quân đánh phá các quận huyện. Lục Dận được cử làm Thứ sử kiêm Hiệu úy và cuối cùng đánh tan lực lượng này. Đây là hạt nhân sự kiện được các nguồn trong dự án xác nhận rõ nhất.",
+      "bodyEn": "The Complete Annals records that people in Cuu Chan attacked towns and that a woman from the commandery, Trieu Au, then assembled forces and attacked districts. Lu Yin was appointed inspector and commandant and ultimately defeated the movement. This is the best-attested core of the event in the permitted source set.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "evidenceType": "chronicle_record"
+    },
+    {
+      "title": "Vai trò lãnh đạo trong cách kể muộn",
+      "titleEn": "Leadership in later narrative",
+      "body": "Việt Nam sử lược kể Bà Triệu ở với người anh Triệu Quốc Đạt, chiêu mộ lực lượng, ra giúp anh và được quân sĩ tôn làm chủ; sách cũng kể cuộc chống cự kéo dài năm sáu tháng. Những chi tiết này có giá trị để hiểu truyền thống kể sử đầu thế kỷ XX, nhưng không xuất hiện đầy đủ trong đoạn biên niên ngắn của Toàn thư.",
+      "bodyEn": "Viet Nam Su Luoc says Lady Trieu lived with her elder brother Trieu Quoc Dat, recruited followers, joined his rising and was chosen as leader; it also says the resistance lasted five or six months. These details illuminate an early twentieth-century historical narrative but are not all present in the short annalistic passage of the Complete Annals.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "later_narrative_with_source_difference"
+    },
+    {
+      "title": "Voi chiến, áo vàng và hình tượng nữ tướng",
+      "titleEn": "War elephant, golden clothing and the warrior image",
+      "body": "Toàn thư chép Bà Triệu thường cưỡi đầu voi khi chiến đấu; phần dẫn Giao Chỉ chí còn kể áo dát vàng và giày mũi cong. Đây là chi tiết có trong truyền thống văn bản cổ, nhưng những mô tả ngoại hình kỳ dị đi kèm cần được đọc như lớp hình tượng và truyền thuyết, không phải dữ liệu sinh học có thể kiểm chứng.",
+      "bodyEn": "The Complete Annals says Lady Trieu rode on an elephant in battle; its quotation from the Jiaozhi Gazetteer adds golden clothing and curved shoes. These details belong to an old textual tradition, while accompanying extraordinary bodily descriptions should be read as imagery and legend rather than verifiable biological data.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S4"
+      ],
+      "evidenceType": "chronicle_record_and_legendary_imagery"
+    },
+    {
+      "title": "Kết cục và niên đại qua các nguồn",
+      "titleEn": "Ending and chronology across sources",
+      "body": "Các nguồn thống nhất đặt cuộc nổi dậy và thất bại vào năm 248. Toàn thư chỉ chép Lục Dận đánh tan lực lượng của Bà Triệu và dẫn một nguồn nói sau khi chết bà thành thần. Việt Nam sử lược kể bà lui về Bồ Điền, tự tử và khi ấy 23 tuổi. Website ghi rõ đây là hai tầng tư liệu khác nhau, không biến tuổi 23 hoặc địa điểm tự tử thành dữ kiện chắc chắn tuyệt đối.",
+      "bodyEn": "The sources agree that the uprising and defeat occurred in 248. The Complete Annals only says Lu Yin defeated her forces and quotes a source saying she became a spirit after death. Viet Nam Su Luoc says she withdrew to Bo Dien, took her own life and was twenty-three. The site marks these as different layers of evidence rather than treating the age or place of death as unquestionably certain.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "historical_fact_and_later_account"
+    },
+    {
+      "title": "Câu nói nổi tiếng: tư liệu hay biểu tượng?",
+      "titleEn": "The famous declaration: evidence or symbol?",
+      "body": "Lời tuyên bố về “cưỡi cơn gió mạnh, đạp luồng sóng dữ” được Việt Nam sử lược ghi lại trong một tác phẩm biên soạn nhiều thế kỷ sau sự kiện. Câu nói có sức sống lớn trong ký ức dân tộc, nhưng không phải lời ghi âm hay văn bản đương thời; vì vậy chỉ nên dẫn với nhãn “theo Việt Nam sử lược”.",
+      "bodyEn": "The declaration about riding strong winds and trampling fierce waves appears in Viet Nam Su Luoc, compiled many centuries after the event. It became powerful in national memory, but it is not a contemporary transcript; it should therefore be cited specifically as “according to Viet Nam Su Luoc.”",
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "later_attributed_speech"
+    },
+    {
+      "title": "Di sản và ký ức hậu thế",
+      "titleEn": "Legacy and later memory",
+      "body": "Việt Nam sử lược kể rằng về sau Lý Nam Đế khen Bà Triệu trung dũng, cho lập miếu và phong hiệu; Người Kể Sử tổng hợp thêm các lớp thơ ca, đền thờ và tranh luận về tên gọi. Kho báo chí số hóa của Thư viện Quốc gia còn lưu bài viết về Bà Triệu trên Phụ Nữ Tân Văn năm 1931, cho thấy hình tượng nữ anh hùng tiếp tục được diễn giải trong đời sống báo chí thế kỷ XX. Đây là lịch sử tiếp nhận, không phải bằng chứng trực tiếp cho từng chi tiết của năm 248.",
+      "bodyEn": "Viet Nam Su Luoc says that Ly Nam De later praised Lady Trieu’s courage, ordered a shrine and granted a title; Nguoi Ke Su compiles later poetry, temples and debates over her names. The National Library’s digitized newspaper collection preserves a 1931 Phu Nu Tan Van article about Lady Trieu, showing how the heroine continued to be interpreted in twentieth-century print culture. This is reception history, not direct evidence for every detail of 248.",
+      "sources": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "sourceIds": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "evidenceType": "reception_history"
+    }
+  ],
+  "timeline": [
+    {
+      "year": "Không rõ",
+      "vi": "Năm sinh và tên riêng nguyên thủy của Bà Triệu chưa được bộ nguồn cho phép xác nhận chắc chắn.",
+      "en": "Lady Trieu’s birth year and original personal name are not securely established by the permitted source set.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "uncertain"
+    },
+    {
+      "year": "226",
+      "vi": "Sau khi Sĩ Nhiếp mất, Đông Ngô tổ chức lại việc cai trị Giao Châu; Cửu Chân tiếp tục là khu vực có nhiều biến động.",
+      "en": "After Si Nhiep died, Eastern Wu reorganized the administration of Jiaozhou; Cuu Chan remained a region of recurring unrest.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_context"
+    },
+    {
+      "year": "248",
+      "vi": "Dân Cửu Chân đánh hãm thành ấp, làm các châu quận dao động.",
+      "en": "People in Cuu Chan attacked towns, unsettling the commanderies and districts.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "evidenceType": "historical_fact"
+    },
+    {
+      "year": "248",
+      "vi": "Đông Ngô cử Lục Dận làm Thứ sử Giao Châu kiêm chức quân sự để khôi phục kiểm soát.",
+      "en": "Eastern Wu appointed Lu Yin inspector of Jiaozhou with military authority to restore control.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "evidenceType": "historical_fact"
+    },
+    {
+      "year": "248",
+      "vi": "Toàn thư chép một người con gái Cửu Chân tên Triệu Ẩu tập hợp lực lượng, đánh phá các quận huyện.",
+      "en": "The Complete Annals records that a woman from Cuu Chan called Trieu Au assembled forces and attacked districts.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "evidenceType": "historical_fact"
+    },
+    {
+      "year": "248",
+      "vi": "Lục Dận đánh tan phong trào; các nguồn không cho phép tái dựng chắc chắn toàn bộ diễn biến chiến dịch.",
+      "en": "Lu Yin defeated the movement; the permitted sources do not allow a secure reconstruction of the entire campaign.",
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "evidenceType": "historical_fact_and_limit"
+    },
+    {
+      "year": "248",
+      "vi": "Việt Nam sử lược kể Bà Triệu lui về Bồ Điền và tự tử khi 23 tuổi; đây là cách kể muộn hơn đoạn Toàn thư.",
+      "en": "Viet Nam Su Luoc says Lady Trieu withdrew to Bo Dien and took her own life at twenty-three; this is later than the Complete Annals passage.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "evidenceType": "later_account"
+    },
+    {
+      "year": "Hậu thế",
+      "vi": "Bà Triệu được thờ phụng, ca ngợi trong sử và thơ ca; hình tượng của bà còn xuất hiện trong báo chí Việt Nam đầu thế kỷ XX.",
+      "en": "Lady Trieu was worshipped and praised in chronicles and poetry; her image also appeared in early twentieth-century Vietnamese newspapers.",
+      "sources": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "sourceIds": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "evidenceType": "reception_history"
+    }
+  ],
+  "facts": [
+    {
+      "id": "F1",
+      "kind": "historical_name",
+      "vi": "Đại Việt sử ký toàn thư gọi người nữ thủ lĩnh năm 248 là Triệu Ẩu; phần dẫn Giao Chỉ chí chép dạng Triệu Muội.",
+      "en": "The Complete Annals calls the female leader of 248 Trieu Au; its quotation from the Jiaozhi Gazetteer gives the form Trieu Muoi.",
+      "sources": [
+        "S1"
+      ],
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F2",
+      "kind": "disputed_name",
+      "vi": "Việt Nam sử lược dùng tên Triệu Thị Chinh và ghi chú các kỳ xuất bản trước để Triệu Ẩu; tên riêng của bà vì vậy không hoàn toàn thống nhất giữa các nguồn.",
+      "en": "Viet Nam Su Luoc uses Trieu Thi Chinh and notes that earlier editions used Trieu Au; her personal name is therefore not consistent across sources.",
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "F3",
+      "kind": "historical_fact",
+      "vi": "Cuộc nổi dậy gắn với Bà Triệu diễn ra tại Cửu Chân vào năm 248, dưới thời Đông Ngô cai trị Giao Châu.",
+      "en": "The uprising associated with Lady Trieu occurred in Cuu Chan in 248 CE under Eastern Wu rule in Jiaozhou.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "F4",
+      "kind": "historical_fact",
+      "vi": "Toàn thư chép dân Cửu Chân đánh hãm thành ấp và các châu quận đều nao núng.",
+      "en": "The Complete Annals records that people in Cuu Chan attacked towns and unsettled the wider region.",
+      "sources": [
+        "S1"
+      ],
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F5",
+      "kind": "historical_fact",
+      "vi": "Đông Ngô cử Lục Dận làm Thứ sử Giao Châu kiêm chức quân sự trong bối cảnh biến động năm 248.",
+      "en": "Eastern Wu appointed Lu Yin inspector of Jiaozhou with military authority during the unrest of 248.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "F6",
+      "kind": "historical_fact",
+      "vi": "Toàn thư chép Triệu Ẩu tập hợp lực lượng và đánh phá các quận huyện.",
+      "en": "The Complete Annals records that Trieu Au assembled forces and attacked districts.",
+      "sources": [
+        "S1"
+      ],
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F7",
+      "kind": "historical_fact",
+      "vi": "Toàn thư chép Lục Dận đánh tan lực lượng của Triệu Ẩu.",
+      "en": "The Complete Annals records that Lu Yin defeated Trieu Au’s forces.",
+      "sources": [
+        "S1"
+      ],
+      "sourceIds": [
+        "S1"
+      ]
+    },
+    {
+      "id": "F8",
+      "kind": "chronicle_and_imagery",
+      "vi": "Toàn thư và phần dẫn Giao Chỉ chí gắn Bà Triệu với hình tượng cưỡi voi; các mô tả ngoại hình kỳ dị cần được phân loại là hình tượng/truyền thuyết.",
+      "en": "The Complete Annals and its Jiaozhi Gazetteer quotation associate Lady Trieu with riding an elephant; extraordinary bodily descriptions should be classified as imagery or legend.",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S4"
+      ]
+    },
+    {
+      "id": "F9",
+      "kind": "later_account",
+      "vi": "Việt Nam sử lược kể Bà Triệu ở với người anh Triệu Quốc Đạt và về sau được lực lượng của ông tôn làm chủ.",
+      "en": "Viet Nam Su Luoc says Lady Trieu lived with her elder brother Trieu Quoc Dat and was later chosen as leader by his forces.",
+      "sources": [
+        "S2"
+      ],
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F10",
+      "kind": "later_account",
+      "vi": "Việt Nam sử lược kể cuộc chống cự với Lục Dận kéo dài năm sáu tháng.",
+      "en": "Viet Nam Su Luoc says the resistance against Lu Yin lasted five or six months.",
+      "sources": [
+        "S2"
+      ],
+      "sourceIds": [
+        "S2"
+      ]
+    },
+    {
+      "id": "F11",
+      "kind": "later_account",
+      "vi": "Việt Nam sử lược kể Bà Triệu lui về Bồ Điền, tự tử và khi ấy 23 tuổi; Toàn thư không chép đầy đủ các chi tiết này trong đoạn biên niên năm 248.",
+      "en": "Viet Nam Su Luoc says Lady Trieu withdrew to Bo Dien, took her own life and was twenty-three; the Complete Annals does not include all of these details in its 248 annal.",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2"
+      ]
+    },
+    {
+      "id": "F12",
+      "kind": "later_attributed_speech",
+      "vi": "Câu nói “cưỡi cơn gió mạnh…” được ghi trong Việt Nam sử lược; chưa có nguồn đương thời trong bộ nguồn dự án để xác nhận nguyên văn.",
+      "en": "The “ride the strong wind” declaration is recorded in Viet Nam Su Luoc; the project source set contains no contemporary text confirming its exact wording.",
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "F13",
+      "kind": "evidence_limit",
+      "vi": "Năm sinh của Bà Triệu chưa được các nguồn sớm trong bộ nguồn cho phép xác nhận chắc chắn.",
+      "en": "Lady Trieu’s birth year is not securely established by the early sources in the permitted set.",
+      "sources": [
+        "S1",
+        "S2",
+        "S4"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S4"
+      ]
+    },
+    {
+      "id": "F14",
+      "kind": "evidence_limit",
+      "vi": "Không có đủ nguồn để khẳng định Bà Triệu lập một triều đại, có kinh đô, quốc hiệu, hệ thống quan chức hoặc quân số chính xác.",
+      "en": "There is insufficient evidence to claim that Lady Trieu founded a dynasty, had a capital or state name, established a full bureaucracy or commanded an exact troop total.",
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ]
+    },
+    {
+      "id": "F15",
+      "kind": "reception_history",
+      "vi": "Các ghi chép muộn kể Bà Triệu được lập miếu, phong hiệu và tiếp tục được tưởng nhớ trong văn học, đền thờ và báo chí thế kỷ XX.",
+      "en": "Later accounts say Lady Trieu received a shrine and title and continued to be remembered in literature, temples and twentieth-century newspapers.",
+      "sources": [
+        "S2",
+        "S4",
+        "S5"
+      ],
+      "sourceIds": [
+        "S2",
+        "S4",
+        "S5"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Đại Việt sử ký toàn thư – Cuốn thứ tư, đời thuộc Ngô, Tấn, Tống, Tề, Lương",
+      "titleEn": "Complete Annals of Dai Viet – Book Four, the periods of Wu, Jin, Song, Qi and Liang",
+      "org": "Đại Việt sử ký toàn thư / Wikisource tiếng Việt",
+      "orgEn": "Complete Annals of Dai Viet / Vietnamese Wikisource",
+      "type": "Chính sử biên soạn đời sau; dùng để xác định cách chép về sự kiện năm 248 và Triệu Ẩu",
+      "typeEn": "Later official chronicle used to establish how the 248 uprising and Trieu Au were recorded",
+      "url": "https://vi.wikisource.org/wiki/%C4%90%E1%BA%A1i_Vi%E1%BB%87t_s%E1%BB%AD_k%C3%BD_to%C3%A0n_th%C6%B0/T%E1%BA%ADp_II/Cu%E1%BB%91n_th%E1%BB%A9_t%C6%B0/%C4%90%E1%BB%9Di_thu%E1%BB%99c_v%E1%BB%81_Ng%C3%B4,_T%E1%BA%A5n,_T%E1%BB%91ng,_T%E1%BB%81,_L%C6%B0%C6%A1ng"
+    },
+    {
+      "id": "S2",
+      "title": "Việt Nam sử lược – Quyển I, Phần II, Chương III: Bà Triệu",
+      "titleEn": "Viet Nam Su Luoc – Book I, Part II, Chapter III: Lady Trieu",
+      "org": "Trần Trọng Kim / Wikisource tiếng Việt",
+      "orgEn": "Tran Trong Kim / Vietnamese Wikisource",
+      "type": "Công trình sử học đầu thế kỷ XX; dùng để đối chiếu cách kể phổ biến và các chi tiết xuất hiện muộn",
+      "typeEn": "Early twentieth-century historical synthesis used to compare popular narrative and later details",
+      "url": "https://vi.wikisource.org/wiki/Vi%E1%BB%87t_Nam_s%E1%BB%AD_l%C6%B0%E1%BB%A3c/Quy%E1%BB%83n_I/Ph%E1%BA%A7n_II/Ch%C6%B0%C6%A1ng_III"
+    },
+    {
+      "id": "S3",
+      "title": "Khảo cứu cổ sử Việt Nam thời Bắc thuộc: từ sau khởi nghĩa Hai Bà Trưng",
+      "titleEn": "A study of early Vietnamese history under northern rule after the Trung Sisters uprising",
+      "org": "Nghiên Cứu Lịch Sử",
+      "orgEn": "Nghien Cuu Lich Su",
+      "type": "Bài khảo cứu đối chiếu Tam quốc chí, Giao Châu ký và các ghi chép liên quan",
+      "typeEn": "Research essay comparing the Records of the Three Kingdoms, Jiaozhou records and related texts",
+      "url": "https://nghiencuulichsu.com/2015/01/27/khao-cuu-co-su-viet-nam-thoi-bac-thuoc-tu-sau-khoi-nghia-hai-ba-trung/"
+    },
+    {
+      "id": "S4",
+      "title": "Bà Triệu – hồ sơ tổng hợp và các vấn đề tên gọi, kết cục, hình tượng",
+      "titleEn": "Lady Trieu – compiled profile on names, ending and later imagery",
+      "org": "Người Kể Sử",
+      "orgEn": "Nguoi Ke Su",
+      "type": "Nguồn kể sử bổ trợ; chỉ dùng để nhận diện dị bản và ký ức hậu thế, không làm căn cứ duy nhất",
+      "typeEn": "Supporting popular-history source used to identify variants and later memory, never as sole evidence",
+      "url": "https://nguoikesu.com/nhan-vat/ba-trieu"
+    },
+    {
+      "id": "S5",
+      "title": "“Bà Triệu-Ẩu” – Phụ Nữ Tân Văn, số 87, ngày 18/6/1931",
+      "titleEn": "“Lady Trieu-Au” – Phu Nu Tan Van, issue 87, 18 June 1931",
+      "org": "Kho báo chí số hóa – Thư viện Quốc gia Việt Nam",
+      "orgEn": "Digitized Newspaper Archive – National Library of Vietnam",
+      "type": "Nguồn báo chí thế kỷ XX; chỉ dùng cho lịch sử tiếp nhận và ký ức hậu thế",
+      "typeEn": "Twentieth-century newspaper source used only for reception history and later memory",
+      "url": "https://baochi.nlv.gov.vn/baochi/cgi-bin/baochi?a=d&d=HtCq19310618.1.9&e=------192-vi-20--1--img-txIN-Cao+Mi%C3%AAn-----"
+    }
+  ],
+  "qaSuggestions": {
+    "vi": [
+      "Các nguồn chép chắc chắn điều gì về cuộc nổi dậy năm 248?",
+      "Tên Triệu Ẩu và Triệu Thị Trinh khác nhau thế nào?",
+      "Có chắc Bà Triệu 23 tuổi khi mất không?",
+      "Câu nói “cưỡi cơn gió mạnh” xuất phát từ nguồn nào?"
+    ],
+    "en": [
+      "What do the sources securely record about the uprising of 248?",
+      "How do the names Trieu Au and Trieu Thi Trinh differ?",
+      "Is it certain that Lady Trieu died at twenty-three?",
+      "Which source records the “ride the strong wind” declaration?"
+    ]
+  },
+  "whatifSuggestions": {
+    "vi": [
+      "Nếu lực lượng nổi dậy củng cố hậu cần trước khi đối đầu Lục Dận thì sao?",
+      "Nếu các cộng đồng ở Cửu Chân duy trì phối hợp lâu hơn thì sao?",
+      "Nếu phong trào tránh giao chiến trực diện và ưu tiên bảo toàn lực lượng thì sao?"
+    ],
+    "en": [
+      "What if the uprising had strengthened logistics before confronting Lu Yin?",
+      "What if communities in Cuu Chan had maintained coordination for longer?",
+      "What if the movement had avoided direct battle and prioritised preserving its forces?"
+    ]
+  },
+  "roleplay": {
+    "maxTurns": 6,
+    "learnerRole": {
+      "vi": "Bạn nhập vai Bà Triệu, người đang lãnh đạo lực lượng nổi dậy ở Cửu Chân năm 248.",
+      "en": "You play Lady Trieu, leading an uprising in Cuu Chan in 248 CE."
+    },
+    "npcRole": {
+      "vi": "AI nhập vai một cố vấn hậu cần và liên minh trong hội đồng nghĩa quân, trình bày phương án cho Bà Triệu.",
+      "en": "The AI plays a logistics-and-alliance adviser in the rebel council, presenting options to Lady Trieu."
+    },
+    "addressRule": {
+      "vi": "Nói ở ngôi thứ nhất với tư cách người cố vấn; gọi người học là “Bà Triệu” hoặc “chủ tướng”. Không bao giờ tự nhận mình là Bà Triệu, Triệu Ẩu hay Triệu Thị Trinh và không viết thay quyết định của người học.",
+      "en": "Speak in the first person as the adviser; address the learner as “Lady Trieu” or “commander”. Never claim to be Lady Trieu, Trieu Au or Trieu Thi Trinh, and never write the learner’s decision for them."
+    },
+    "identityGuard": {
+      "fallbackNpcDialogue": {
+        "vi": "Bà Triệu, xin cân nhắc ba phương án dưới đây; mọi hệ quả tiếp theo đều là mô phỏng giáo dục.",
+        "en": "Lady Trieu, consider the three options below; every consequence that follows is an educational simulation."
+      },
+      "forbiddenNpcPhrases": {
+        "vi": [
+          "Tôi là Bà Triệu",
+          "Ta là Bà Triệu",
+          "Tôi là Triệu Ẩu",
+          "Ta là Triệu Ẩu",
+          "Tôi là Triệu Thị Trinh",
+          "Ta là Triệu Thị Trinh"
+        ],
+        "en": [
+          "I am Lady Trieu",
+          "I am Trieu Au",
+          "I am Trieu Thi Trinh"
+        ]
+      }
+    },
+    "setting": {
+      "vi": "Năm 248 tại Cửu Chân. Bối cảnh có thật: thành ấp bị tiến công, Đông Ngô cử Lục Dận sang khôi phục kiểm soát, và sử chép Bà Triệu tập hợp lực lượng chống lại chính quyền quận huyện. Mọi diễn biến sau lựa chọn của người học là mô phỏng giáo dục.",
+      "en": "Cuu Chan in 248 CE. Historical background: towns have been attacked, Eastern Wu has appointed Lu Yin to restore control, and the chronicles say Lady Trieu gathered forces against commandery administration. All developments following the learner’s choices are educational simulation.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ],
+      "evidenceType": "historical_background"
+    },
+    "opening": {
+      "vi": "Bà Triệu phải quyết định cách bảo toàn lực lượng, xây dựng hậu cần và mở rộng phối hợp địa phương trước khi Lục Dận củng cố quyền kiểm soát. Các phương án và hệ quả cụ thể là mô phỏng, không phải sự kiện đã xảy ra.",
+      "en": "Lady Trieu must decide how to preserve her forces, build logistics and broaden local coordination before Lu Yin consolidates control. The specific options and consequences are simulation, not events that actually occurred.",
+      "sourceIds": [],
+      "evidenceType": "simulation_based_on_historical_background",
+      "contextSourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    "evaluationFactors": {
+      "vi": [
+        "quân sự",
+        "ngoại giao/liên minh",
+        "lòng dân",
+        "hậu cần",
+        "chính trị/chính danh",
+        "quản trị"
+      ],
+      "en": [
+        "military position",
+        "diplomacy and alliances",
+        "public support",
+        "logistics",
+        "politics and legitimacy",
+        "governance"
+      ]
+    },
+    "initialEvaluation": {
+      "military": 3,
+      "diplomacy": 2,
+      "publicSupport": 4,
+      "logistics": 2,
+      "politics": 3,
+      "governance": 2
+    },
+    "rules": {
+      "vi": "Mỗi lượt chưa kết thúc phải có đúng 3 lựa chọn khác nhau. Nguồn chỉ gắn cho bối cảnh có thật; mọi hệ quả do lựa chọn tạo ra phải ghi rõ là mô phỏng. Lượt 6 bắt buộc kết thúc.",
+      "en": "Each unfinished turn must offer exactly three distinct choices. Sources may support only real background; all consequences created by choices must be labelled as simulation. Turn 6 must end."
+    }
+  }
+}

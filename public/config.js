@@ -1,0 +1,6 @@
+window.HISTORY_APP_CONFIG = {
+  API_BASE_URL: "",
+  DEFAULT_CHARACTER_ID: "ba-trieu",
+  KIOSK_IDLE_MS: 180000,
+  ENABLE_KIOSK_RESET: true
+};
